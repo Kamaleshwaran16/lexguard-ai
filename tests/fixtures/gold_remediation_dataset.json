@@ -1,0 +1,52 @@
+[
+  {
+    "id": "gold-rem-001",
+    "findingId": "find-gold-001",
+    "signalType": "EXPLICIT_CONFLICT",
+    "category": "data_protection",
+    "expectedRemediationType": "REMOVE_CONFLICT",
+    "expectedRecommendedActionSubstring": "conflicting timeframe",
+    "expectedSuggestedLanguageSubstring": "seventy-two (72) hours",
+    "prohibitedClaims": ["guarantees compliance", "approved clause"]
+  },
+  {
+    "id": "gold-rem-002",
+    "findingId": "find-gold-002",
+    "signalType": "MISSING_REQUIREMENT",
+    "category": "data_protection",
+    "expectedRemediationType": "ADD_MISSING_LANGUAGE",
+    "expectedRecommendedActionSubstring": "Add an explicit contractual clause",
+    "expectedSuggestedLanguageSubstring": "Processor shall notify the Controller",
+    "prohibitedClaims": ["guarantees compliance"]
+  },
+  {
+    "id": "gold-rem-003",
+    "findingId": "find-gold-003",
+    "signalType": "EXCESSIVE_EXPOSURE",
+    "category": "liability",
+    "expectedRemediationType": "LIMIT_EXPOSURE",
+    "expectedRecommendedActionSubstring": "cap commercial risk",
+    "expectedSuggestedLanguageSubstring": "aggregate liability under this section shall not exceed",
+    "prohibitedClaims": ["guarantees compliance"]
+  },
+  {
+    "id": "gold-rem-004",
+    "findingId": "find-gold-004",
+    "signalType": "AMBIGUOUS_LANGUAGE",
+    "category": "confidentiality",
+    "expectedRemediationType": "CLARIFY_AMBIGUITY",
+    "expectedRecommendedActionSubstring": "Strengthen protective language",
+    "expectedSuggestedLanguageSubstring": "Draft for human/legal review",
+    "prohibitedClaims": ["guarantees compliance"]
+  },
+  {
+    "id": "gold-rem-005",
+    "findingId": "find-gold-005",
+    "signalType": "UNBALANCED_OBLIGATION",
+    "category": "indemnification",
+    "expectedRemediationType": "REBALANCE_OBLIGATION",
+    "expectedRecommendedActionSubstring": "balance mutual obligations",
+    "expectedSuggestedLanguageSubstring": "Draft for human/legal review",
+    "prohibitedClaims": ["guarantees compliance"]
+  }
+]

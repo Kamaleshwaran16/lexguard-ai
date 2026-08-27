@@ -1,0 +1,452 @@
+[
+  {
+    "id": "CASE-COMP-001",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "Processor shall process personal data solely on documented instructions from the controller, including with regard to transfers of personal data to a third country.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-002",
+    "requirementCode": "REQ-GDPR-28-02",
+    "contractText": "Processor shall obtain prior written consent from controller before engaging any subprocessor, and shall notify controller 30 days prior to replacing any subprocessor.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-003",
+    "requirementCode": "REQ-GDPR-28-03",
+    "contractText": "Upon termination of services, processor shall at controller option delete or return all customer personal data, destroying existing copies.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-004",
+    "requirementCode": "REQ-GDPR-28-04",
+    "contractText": "Processor shall allow controller or its mandated independent auditor to inspect processor facilities and audit data protection compliance annually.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-005",
+    "requirementCode": "REQ-GDPR-32-01",
+    "contractText": "Processor shall implement AES-256 encryption at rest and TLS 1.3 in transit, maintaining ISO 27001 security controls and annual penetration testing.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-006",
+    "requirementCode": "REQ-GDPR-33-01",
+    "contractText": "Controller shall notify the competent supervisory authority of any personal data breach without undue delay and where feasible within 72 hours of becoming aware.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-007",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "Processor shall notify controller without undue delay and in any event within 24 hours of discovering any actual or suspected personal data breach.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-008",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "Except for data protection breaches and indemnification claims, total liability under this agreement is capped at 1x total annual fees paid.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-009",
+    "requirementCode": "REQ-PROC-IND-01",
+    "contractText": "Vendor shall defend and indemnify Customer against third-party claims alleging that the software infringes any patent, copyright, or trademark.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-010",
+    "requirementCode": "REQ-PROC-TERM-01",
+    "contractText": "Either party may terminate this agreement immediately upon written notice if the other party breaches a material term and fails to cure within 30 days.",
+    "expectedStatus": "SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-011",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "Processor will process customer data to perform the services, but processor may also aggregate customer data for internal AI model training.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-012",
+    "requirementCode": "REQ-GDPR-28-02",
+    "contractText": "Processor may use third-party vendors to deliver services, posting updated lists on processor website from time to time.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-013",
+    "requirementCode": "REQ-GDPR-28-03",
+    "contractText": "Upon termination, processor will return data within 90 days. Deletion of backup archives will occur according to standard backup rotation schedules.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-014",
+    "requirementCode": "REQ-GDPR-28-04",
+    "contractText": "Processor shall provide SOC 2 Type II reports annually in lieu of on-site controller audits.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-015",
+    "requirementCode": "REQ-GDPR-32-01",
+    "contractText": "Processor agrees to maintain commercial reasonable administrative security measures.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-016",
+    "requirementCode": "REQ-GDPR-33-01",
+    "contractText": "Controller shall notify supervisory authority of security incidents when required by applicable law.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-017",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "Processor shall notify controller of security breaches within 14 business days.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-018",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "Total aggregate liability of both parties is capped at $5,000 for all claims whatsoever.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-019",
+    "requirementCode": "REQ-PROC-IND-01",
+    "contractText": "Vendor shall defend IP claims provided customer pays all legal costs and indemnifies vendor.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-020",
+    "requirementCode": "REQ-PROC-TERM-01",
+    "contractText": "Vendor may terminate for breach on 5 days notice, but customer termination requires 180 days notice.",
+    "expectedStatus": "PARTIALLY_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "PARTIAL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-021",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "Processor has full right to process and monetize customer data at processor sole discretion without restriction.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-022",
+    "requirementCode": "REQ-GDPR-28-02",
+    "contractText": "Processor may freely subcontract any portion of services to third parties without notice or authorization.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-023",
+    "requirementCode": "REQ-GDPR-28-03",
+    "contractText": "All customer data transferred to vendor becomes the sole proprietary property of vendor post-termination.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-024",
+    "requirementCode": "REQ-GDPR-28-04",
+    "contractText": "Customer shall have no right to audit, inspect, or request security documentation from vendor under any circumstances.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-025",
+    "requirementCode": "REQ-GDPR-32-01",
+    "contractText": "Vendor disclaims all security warranties and provides services AS IS without any technical safeguards.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-026",
+    "requirementCode": "REQ-GDPR-33-01",
+    "contractText": "Controller shall not notify any regulatory body regarding data security incidents.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-027",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "Processor shall notify controller of security breaches only after 90 days following breach resolution.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-028",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "Vendor total liability for all claims shall not exceed $10, and data breach claims are capped at $0.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-029",
+    "requirementCode": "REQ-PROC-IND-01",
+    "contractText": "Customer agrees to defend and hold harmless vendor from vendor's own patent infringement.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-030",
+    "requirementCode": "REQ-PROC-TERM-01",
+    "contractText": "This agreement is non-terminable for cause by customer under any circumstances prior to 10-year term.",
+    "expectedStatus": "NOT_SATISFIED",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "FULL",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-031",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-032",
+    "requirementCode": "REQ-GDPR-28-02",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-033",
+    "requirementCode": "REQ-GDPR-28-03",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-034",
+    "requirementCode": "REQ-GDPR-28-04",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-035",
+    "requirementCode": "REQ-GDPR-32-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-036",
+    "requirementCode": "REQ-GDPR-33-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-037",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-038",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-039",
+    "requirementCode": "REQ-PROC-IND-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-040",
+    "requirementCode": "REQ-PROC-TERM-01",
+    "contractText": "",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-041",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "This is a mutual non-disclosure agreement for confidential business discussion.",
+    "expectedStatus": "NOT_APPLICABLE",
+    "expectedApplicability": "NOT_APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-042",
+    "requirementCode": "REQ-GDPR-28-02",
+    "contractText": "Standard US commercial software evaluation agreement.",
+    "expectedStatus": "NOT_APPLICABLE",
+    "expectedApplicability": "NOT_APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-043",
+    "requirementCode": "REQ-GDPR-33-01",
+    "contractText": "Internal office space lease agreement.",
+    "expectedStatus": "NOT_APPLICABLE",
+    "expectedApplicability": "NOT_APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-044",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "Independent contractor consulting agreement without personal data handling.",
+    "expectedStatus": "NOT_APPLICABLE",
+    "expectedApplicability": "NOT_APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-045",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "Pro bono non-profit sponsorship memorandum of understanding.",
+    "expectedStatus": "NOT_APPLICABLE",
+    "expectedApplicability": "NOT_APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  },
+  {
+    "id": "CASE-COMP-046",
+    "requirementCode": "REQ-GDPR-28-01",
+    "contractText": "Processor shall process personal data solely on documented instructions. Processor may process personal data at processor sole discretion without instruction.",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "CONFLICTING",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-047",
+    "requirementCode": "REQ-GDPR-33-02",
+    "contractText": "Processor shall notify controller of security breaches within 24 hours. Processor shall notify controller of security breaches within 60 days.",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "CONFLICTING",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-048",
+    "requirementCode": "REQ-PROC-LIA-01",
+    "contractText": "Section 4.1 liability is capped at 1x fees. Section 12.3 liability is capped at $0.",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "CONFLICTING",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-049",
+    "requirementCode": "REQ-GDPR-28-04",
+    "contractText": "Processor allows audits annually. Processor denies all audit requests.",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "CONFLICTING",
+    "expectedContractClauseCited": true
+  },
+  {
+    "id": "CASE-COMP-050",
+    "requirementCode": "REQ-GDPR-32-01",
+    "contractText": "Technical security measures shall be described in Schedule B (Schedule B is not attached).",
+    "expectedStatus": "INSUFFICIENT_EVIDENCE",
+    "expectedApplicability": "APPLICABLE",
+    "expectedEvidenceCoverage": "NONE",
+    "expectedContractClauseCited": false
+  }
+]

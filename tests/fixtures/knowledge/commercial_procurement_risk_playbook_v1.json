@@ -1,0 +1,34 @@
+{
+  "sourceId": "SRC-PLAYBOOK-V1",
+  "authorityTier": "TIER_3",
+  "sourceType": "Internal Playbook",
+  "title": "LexGuard Commercial Procurement Risk Playbook",
+  "authority": "LexGuard Demonstration Policy",
+  "jurisdiction": "US-DELAWARE",
+  "documentType": "CORPORATE_POLICY",
+  "version": "v1.0",
+  "effectiveDate": "2026-01-01",
+  "canonicalUrl": null,
+  "sections": [
+    {
+      "sectionReference": "Section 1. Liability Allocation Standards",
+      "text": "All commercial vendor contracts must include a mutual cap on indirect and consequential damages. Total aggregate liability for standard SaaS services shall not exceed twelve (12) months of fees paid prior to the claim. Unlimited liability is permitted solely for gross negligence, willful misconduct, or breach of confidentiality obligations."
+    },
+    {
+      "sectionReference": "Section 2. Data Protection & Security Controls",
+      "text": "Vendors processing Customer Personal Data must maintain SOC 2 Type II or ISO 27001 certifications. Vendors must notify Customer in writing within twenty-four (24) hours of discovering a confirmed Security Incident or Personal Data Breach. Encryption must be enforced using AES-256 for data at rest and TLS 1.3 for data in transit."
+    },
+    {
+      "sectionReference": "Section 3. Intellectual Property Ownership & Indemnification",
+      "text": "Customer retains exclusive ownership of all Customer Data, proprietary workflows, and custom developments. Vendor must provide an IP Infringement Indemnity holding Customer harmless against third-party patent, copyright, or trade secret infringement claims."
+    },
+    {
+      "sectionReference": "Section 4. Audit & Inspection Rights",
+      "text": "Customer or its designated independent auditor shall have the right to audit Vendor's information security practices, data centers, and compliance records upon thirty (30) days prior written notice, no more than once per calendar year."
+    },
+    {
+      "sectionReference": "Section 5. Termination & Data Deletion",
+      "text": "Either party may terminate for material breach if the breaching party fails to cure within thirty (30) days of receiving written notice. Upon contract termination, Vendor must securely return or purge all Customer Personal Data within thirty (30) days."
+    }
+  ]
+}

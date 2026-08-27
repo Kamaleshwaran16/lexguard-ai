@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CASE-RISK-001",
+    "description": "Single CRITICAL risk signal triggers dominant risk floor of 65.0",
+    "findings": [
+      {
+        "id": "f-01",
+        "category": "data_protection",
+        "severity": "CRITICAL",
+        "signalType": "EXPLICIT_CONFLICT",
+        "isVerified": true
+      }
+    ],
+    "expectedMinOverallScore": 65.0,
+    "expectedBand": "HIGH"
+  },
+  {
+    "id": "CASE-RISK-002",
+    "description": "Multiple CRITICAL risk signals trigger dominant risk floor of 82.0",
+    "findings": [
+      {
+        "id": "f-02a",
+        "category": "data_protection",
+        "severity": "CRITICAL",
+        "signalType": "EXPLICIT_CONFLICT",
+        "isVerified": true
+      },
+      {
+        "id": "f-02b",
+        "category": "liability",
+        "severity": "CRITICAL",
+        "signalType": "EXCESSIVE_EXPOSURE",
+        "isVerified": true
+      }
+    ],
+    "expectedMinOverallScore": 82.0,
+    "expectedBand": "CRITICAL"
+  },
+  {
+    "id": "CASE-RISK-003",
+    "description": "Unverified risk signal does not contribute to score (Hard Evidence Rule)",
+    "findings": [
+      {
+        "id": "f-03",
+        "category": "compliance",
+        "severity": "CRITICAL",
+        "signalType": "MISSING_REQUIREMENT",
+        "isVerified": false
+      }
+    ],
+    "expectedOverallScore": 0.0,
+    "expectedBand": "LOW"
+  },
+  {
+    "id": "CASE-RISK-004",
+    "description": "Score reproducibility check (RISK-INT-01)",
+    "findings": [
+      {
+        "id": "f-04a",
+        "category": "confidentiality",
+        "severity": "MEDIUM",
+        "signalType": "WEAK_PROTECTION",
+        "isVerified": true
+      },
+      {
+        "id": "f-04b",
+        "category": "liability",
+        "severity": "HIGH",
+        "signalType": "EXCESSIVE_EXPOSURE",
+        "isVerified": true
+      }
+    ],
+    "expectedBand": "MODERATE"
+  },
+  {
+    "id": "CASE-RISK-005",
+    "description": "Human override preserves original severity and updates overall score deterministically",
+    "findings": [
+      {
+        "id": "f-05",
+        "category": "termination",
+        "severity": "HIGH",
+        "originalSeverity": "CRITICAL",
+        "signalType": "UNBALANCED_OBLIGATION",
+        "isVerified": true
+      }
+    ],
+    "expectedBand": "MODERATE"
+  }
+]

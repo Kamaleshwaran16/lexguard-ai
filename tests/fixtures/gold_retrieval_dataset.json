@@ -1,0 +1,212 @@
+[
+  {
+    "id": "q-01",
+    "query": "24-hour breach notification obligation to controller",
+    "expectedSourceId": "EU GDPR Article 33",
+    "expectedSection": "EU GDPR Article 33(2) Processor Breach Notification Mandate",
+    "keywords": ["processor", "notify", "controller", "undue delay", "personal data breach"]
+  },
+  {
+    "id": "q-02",
+    "query": "controller data breach notification to supervisory authority timeline 72 hours",
+    "expectedSourceId": "EU GDPR Article 33",
+    "expectedSection": "EU GDPR Article 33(1) Controller Breach Notification Timeline",
+    "keywords": ["72 hours", "supervisory authority", "risk to rights and freedoms"]
+  },
+  {
+    "id": "q-03",
+    "query": "technical and organizational security measures encryption pseudonymization",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(1) Security of Processing Technical Measures",
+    "keywords": ["pseudonymization", "encryption", "state of the art", "confidentiality", "integrity"]
+  },
+  {
+    "id": "q-04",
+    "query": "processor processes personal data solely on documented instructions controller",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(a) Documented Instructions",
+    "keywords": ["documented instructions", "subject-matter", "duration", "transfers"]
+  },
+  {
+    "id": "q-05",
+    "query": "engaging subprocessor prior written authorization of controller",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(2) Subprocessor Authorization",
+    "keywords": ["subprocessor", "written authorization", "opportunity to object"]
+  },
+  {
+    "id": "q-06",
+    "query": "delete or return personal data at choice of controller upon contract termination",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(g) Data Deletion & Return",
+    "keywords": ["delete", "return", "end of provision of services", "copies"]
+  },
+  {
+    "id": "q-07",
+    "query": "audits and inspections contributed to by processor mandated by controller",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(h) Audit & Inspection Rights",
+    "keywords": ["demonstrate compliance", "audits", "inspections", "auditor"]
+  },
+  {
+    "id": "q-08",
+    "query": "persons authorized to process committed themselves to confidentiality",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(b) Confidentiality Obligation",
+    "keywords": ["confidentiality", "statutory obligation", "authorized"]
+  },
+  {
+    "id": "q-09",
+    "query": "processor providing sufficient guarantees appropriate technical organizational measures",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(1) Processor Guarantees",
+    "keywords": ["sufficient guarantees", "protection of rights", "data subject"]
+  },
+  {
+    "id": "q-10",
+    "query": "security risk assessment accidental or unlawful destruction loss disclosure",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(2) Risk Evaluation Criteria",
+    "keywords": ["accidental", "unlawful destruction", "loss", "unauthorized disclosure"]
+  },
+  {
+    "id": "q-11",
+    "query": "aggregate liability cap 12 months fees paid consequential damages",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 1. Liability Allocation Standards",
+    "keywords": ["aggregate liability", "12 months", "consequential damages", "gross negligence"]
+  },
+  {
+    "id": "q-12",
+    "query": "SOC 2 Type II ISO 27001 vendor security certification requirement",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 2. Data Protection & Security Controls",
+    "keywords": ["SOC 2", "ISO 27001", "AES-256", "TLS 1.3"]
+  },
+  {
+    "id": "q-13",
+    "query": "vendor IP infringement indemnity hold customer harmless third party claims",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 3. Intellectual Property Ownership & Indemnification",
+    "keywords": ["infringement indemnity", "harmless", "patent", "copyright", "trade secret"]
+  },
+  {
+    "id": "q-14",
+    "query": "independent auditor inspection right 30 days prior written notice once per year",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 4. Audit & Inspection Rights",
+    "keywords": ["independent auditor", "30 days", "prior written notice", "once per calendar year"]
+  },
+  {
+    "id": "q-15",
+    "query": "cure period material breach 30 days termination right",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 5. Termination & Data Deletion",
+    "keywords": ["cure", "30 days", "written notice", "material breach"]
+  },
+  {
+    "id": "q-16",
+    "query": "regularly testing assessing evaluating effectiveness of technical security measures",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(1) Security of Processing Technical Measures",
+    "keywords": ["regularly testing", "assessing", "evaluating effectiveness"]
+  },
+  {
+    "id": "q-17",
+    "query": "ability to restore availability and access to personal data in timely manner",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(1) Security of Processing Technical Measures",
+    "keywords": ["restore availability", "timely manner", "physical technical incident"]
+  },
+  {
+    "id": "q-18",
+    "query": "processor assists controller responding to requests exercising data subject rights",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(e) Data Subject Rights Assistance",
+    "keywords": ["assisting controller", "data subject rights", "requests"]
+  },
+  {
+    "id": "q-19",
+    "query": "unlimited liability gross negligence willful misconduct confidentiality breach",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 1. Liability Allocation Standards",
+    "keywords": ["unlimited liability", "gross negligence", "willful misconduct"]
+  },
+  {
+    "id": "q-20",
+    "query": "encryption data at rest AES-256 TLS 1.3 transit",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 2. Data Protection & Security Controls",
+    "keywords": ["AES-256", "TLS 1.3", "data at rest", "data in transit"]
+  },
+  {
+    "id": "q-21",
+    "query": "customer retains exclusive ownership of customer data proprietary workflows",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 3. Intellectual Property Ownership & Indemnification",
+    "keywords": ["exclusive ownership", "customer data", "custom developments"]
+  },
+  {
+    "id": "q-22",
+    "query": "processor security measures pursuant to article 32 required",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(c) Security Measures",
+    "keywords": ["measures required", "Article 32", "security of processing"]
+  },
+  {
+    "id": "q-23",
+    "query": "inform controller of intended changes addition replacement subprocessors",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(2) Subprocessor Authorization",
+    "keywords": ["inform controller", "intended changes", "addition replacement"]
+  },
+  {
+    "id": "q-24",
+    "query": "statutory obligation Union or Member State law data retention requirement",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(g) Data Deletion & Return",
+    "keywords": ["Union or Member State law", "requires storage"]
+  },
+  {
+    "id": "q-25",
+    "query": "demonstrate compliance obligations laid down in article 28",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(3)(h) Audit & Inspection Rights",
+    "keywords": ["demonstrate compliance", "obligations laid down"]
+  },
+  {
+    "id": "q-26",
+    "query": "ongoing confidentiality integrity availability resilience processing systems",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(1) Security of Processing Technical Measures",
+    "keywords": ["confidentiality", "integrity", "availability", "resilience"]
+  },
+  {
+    "id": "q-27",
+    "query": "securely return or purge all customer personal data within 30 days",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 5. Termination & Data Deletion",
+    "keywords": ["securely return", "purge", "30 days"]
+  },
+  {
+    "id": "q-28",
+    "query": "data protection audit information security practices data centers",
+    "expectedSourceId": "LexGuard Procurement Playbook",
+    "expectedSection": "Section 4. Audit & Inspection Rights",
+    "keywords": ["information security practices", "data centers", "once per calendar year"]
+  },
+  {
+    "id": "q-29",
+    "query": "processing carried out on behalf of controller processor sufficient guarantees",
+    "expectedSourceId": "EU GDPR Article 28",
+    "expectedSection": "EU GDPR Article 28(1) Processor Guarantees",
+    "keywords": ["on behalf of controller", "sufficient guarantees"]
+  },
+  {
+    "id": "q-30",
+    "query": "state of the art implementation costs scope context purposes of processing risk",
+    "expectedSourceId": "EU GDPR Article 32",
+    "expectedSection": "EU GDPR Article 32(1) Security of Processing Technical Measures",
+    "keywords": ["state of the art", "costs of implementation", "rights and freedoms"]
+  }
+]

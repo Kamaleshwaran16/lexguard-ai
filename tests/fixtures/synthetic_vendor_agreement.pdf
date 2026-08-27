@@ -1,0 +1,138 @@
+%PDF-1.5
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [ 3 0 R 6 0 R 9 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1959 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 750 Td
+(ACME VENDOR SERVICES & DATA PROCESSING AGREEMENT \(2026\)) '
+() '
+(Section 1. Definitions and Interpretation) '
+(1.1 "Customer" means Acme Corporation and its designated affiliates.) '
+(1.2 "Supplier" means Apex Cloud Services LLC.) '
+(1.3 "Personal Data" means any information relating to an identified or identifiable natural person processed under this Agreement.) '
+(1.4 "Security Incident" means a breach of security leading to accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to Personal Data.) '
+() '
+(Section 2. Provision of Cloud Infrastructure Services) '
+(2.1 Supplier shall provide high-availability enterprise cloud infrastructure services as specified in Exhibit A.) '
+(2.2 Supplier guarantees 99.9% monthly service uptime uptime SLA.) '
+() '
+(Section 3. Confidentiality Obligations) '
+(3.1 Each party shall hold in strict confidence all proprietary technical and commercial information disclosed by the other party.) '
+(3.2 Confidential Information shall not be disclosed to any third party without prior written consent.) '
+() '
+(Section 4. Data Processing Obligations \(GDPR Article 28\)) '
+(4.1 Supplier shall process Customer Personal Data solely on documented instructions from Customer and in compliance with EU Data Protection Law.) '
+(4.2 Supplier shall ensure that all personnel authorized to process Customer Personal Data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality.) '
+() '
+(Section 5. Information Security Controls & Standards) '
+(5.1 Supplier shall implement technical and organizational measures including AES-256 encryption for data at rest and TLS 1.3 encryption for data in transit.) '
+(5.2 Supplier will maintain appropriate security measures as reasonably necessary from time to time based on general industry practice.) '
+() '
+(Section 6. Data Retention and Archival Policies) '
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 7 0 R >> >> /MediaBox [0 0 612 792] /Contents 8 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Length 1757 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 750 Td
+(6.1 Personal Data retained during the active subscription term shall be stored in secure, immutable data archives.) '
+() '
+(Section 7. Data Deletion and Return) '
+(7.1 Upon termination or expiry of this Agreement, Supplier shall delete or return all Customer Personal Data within thirty \(30\) days of termination.) '
+() '
+(Section 8. Audit Rights and Security Inspections) '
+(8.1 Supplier shall allow Customer or an independent accredited auditor to conduct annual security compliance audits of Supplier's processing facilities.) '
+() '
+(Section 9. Subcontracting and Sub-processors) '
+(9.1 Supplier may engage sub-processors for maintenance and infrastructure operations.) '
+() '
+(Section 10. Personal Data Breach Notification Timeline) '
+(10.1 In the event of a confirmed Personal Data Breach involving Customer Personal Data, Supplier may notify Customer within thirty \(30\) days of discovery.) '
+() '
+(Section 11. Limitation of Liability and Exposure) '
+(11.1 Supplier's total aggregate liability under this Agreement shall be limited to one \(1\) times the annual fees paid by Customer.) '
+(11.2 However, data protection indemnification claims, privacy violations, and security breach losses shall be excluded from the general aggregate liability cap and remain uncapped.) '
+() '
+(Section 12. Mutual Indemnification) '
+(12.1 Supplier shall defend, indemnify, and hold harmless Customer against third-party claims arising from gross negligence or willful misconduct.) '
+() '
+(Section 13. Intellectual Property Rights) '
+(13.1 Customer retains all right, title, and interest in Customer Personal Data. Supplier retains rights in its proprietary software platform.) '
+() '
+(Section 14. Termination & Notice Provisions) '
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 10 0 R >> >> /MediaBox [0 0 612 792] /Contents 11 0 R >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+11 0 obj
+<< /Length 952 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 750 Td
+(14.1 Either party may terminate this Agreement immediately upon written notice without cause.) '
+(14.2 Supplier must provide thirty \(30\) days prior written notice to Customer before terminating any active production service.) '
+() '
+(Section 15. Governing Law and Jurisdiction) '
+(15.1 This Agreement shall be governed by and construed in accordance with the laws of Ireland and the European Union.) '
+() '
+(Section 16. Dispute Resolution Procedure) '
+(16.1 Any controversy or claim arising out of this Agreement shall be submitted to binding commercial arbitration in Dublin, Ireland.) '
+() '
+(Section 17. Cyber Liability Insurance) '
+(17.1 Supplier shall maintain Cyber Liability Insurance with a minimum coverage of five million Euros \(€5,000,000\) per occurrence.) '
+() '
+(Section 18. Payment Terms and Invoicing) '
+(18.1 Customer shall pay all undisputed invoices within thirty \(30\) days of invoice date.) '
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000255 00000 n 
+0000000325 00000 n 
+0000002336 00000 n 
+0000002462 00000 n 
+0000002532 00000 n 
+0000004341 00000 n 
+0000004469 00000 n 
+0000004540 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+5544
+%%EOF
